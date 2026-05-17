@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>PCR-360 Client Links</title>
+    <link>https://pcr-360.com</link>
+    <description>Quick access to PCR-360 environments for all clients</description>
+
+    <item>
+      <title>GMU</title>
+      <link>https://pcr360.gmu.pcr-360.com/</link>
+      <guid>pcr360-gmu</guid>
+      <description>
+        Prod: https://pcr360.gmu.pcr-360.com/ |
+        Test: https://pcr360-test.gmu.pcr-360.com |
+        Pcr: https://gmu.pcr.pcr-360.com/ |
+        Drive: https://drive.google.com/drive/folders/1h4QWkxZyi15bebsuIuPuxWyvSLcfmN4O |
+        Schedule: https://docs.google.com/spreadsheets/d/1ftS-IJyJCjUfHsBdOn4esG4IyXUEH7Ce |
+        Items: https://docs.google.com/spreadsheets/d/1p7qb1umUStNPihOnN97dYkUpuWL-0Kl6
+      </description>
+    </item>
+
+    <item>
+      <title>UTK</title>
+      <link>https://pcr360.utk.pcr-360.com/</link>
+      <guid>pcr360-utk</guid>
+      <description>
+        Prod: https://pcr360.utk.pcr-360.com/ |
+        Test: https://pcr360-test.utk.pcr-360.com |
+        Pcr: https://utk.pcr.pcr-360.com/ |
+        Drive: https://drive.google.com/drive/folders/1rqbXXveUQtqs0I01oexMEdW7YSn-rg6B |
+        Schedule: https://docs.google.com/spreadsheets/d/1IOxHI399EMZKEYnlq_pHRCmjcjBf0pcm |
+        Items: https://docs.google.com/spreadsheets/d/1_HZknLkyzBws9zV8g7JfjXEPbA9y5I2lv19AUyyd7pQ
+      </description>
+    </item>
+
+    <item>
+      <title>UTHSC</title>
+      <link>https://pcr360.uthsc.pcr-360.com/</link>
+      <guid>pcr360-uthsc</guid>
+      <description>
+        Prod: https://pcr360.uthsc.pcr-360.com/ |
+        Test: https://pcr360-test.uthsc.pcr-360.com |
+        Pcr: https://uthsc.pcr.pcr-360.com/ |
+        Drive: https://drive.google.com/drive/folders/1V3aMEUIItgFYq8eJf3IU3P0YMkJyz6CC |
+        Schedule: https://docs.google.com/spreadsheets/d/15yMAi-RbKQ_cXOqbPbr1oc4ZXYROX3kA/ |
+        Items: https://docs.google.com/spreadsheets/d/1eEcqrryJgcusVwBruyKQcbLopwKzbPoYNfJxG46zbWE
+      </description>
+    </item>
+
+    <item>
+      <title>SaintFrancis</title>
+      <link>https://pcr360.saintfrancis.pcr-360.com/</link>
+      <guid>pcr360-saintfrancis</guid>
+      <description>
+        Prod: https://pcr360.saintfrancis.pcr-360.com/ |
+        Test: https://pcr360-test.saintfrancis.pcr-360.com |
+        Pcr: https://saintfrancis.pcr.pcr-360.com/ |
+        Drive: https://drive.google.com/drive/folders/1w_nirqaFnqlLaF4pGq98EFFXpZK09vxN |
+        Schedule: https://docs.google.com/spreadsheets/d/1XgVe8bXaX1YeIkzX1s8V5mP88i3-6TVW |
+        Items: https://docs.google.com/spreadsheets/d/1CAZxaPyjnK9mOiTzUvxBdDa3SSlGsmbhhxMfJ7OKHuE
+      </description>
+    </item>
+
+    <item>
+      <title>UAB</title>
+      <link>https://pcr360.uab.pcr-360.com</link>
+      <guid>pcr360-uab</guid>
+      <description>
+        Prod: https://pcr360.uab.pcr-360.com |
+        Test: https://pcr360-test.uab.pcr-360.com |
+        Pcr: https://uab.pcr.pcr-360.com/ |
+        Drive: https://drive.google.com/drive/folders/1KvQckVblX9zo_wr5i1qMUDKIBc3Mh3J_/ |
+        Schedule: https://docs.google.com/spreadsheets/d/1oRKVWSxafYS2FsjORrOpVNyPMEh8KSVf/ |
+        Items: https://docs.google.com/spreadsheets/d/1FBNSYla22nSYuSOc1fbDyNCHmrkDhiUgscvnpCOFB7w/
+      </description>
+    </item>
+
+    <item>
+      <title>FIU</title>
+      <link>https://pcr360.fiu.pcr-360.com</link>
+      <guid>pcr360-fiu</guid>
+      <description>
+        Prod: https://pcr360.fiu.pcr-360.com |
+        Test: https://pcr360-test.fiu.pcr-360.com |
+        Pcr: https://fiu.pcr.pcr-360.com/ |
+        Drive: https://drive.google.com/drive/folders/16Lyq3nUqEnoI8AR03IJh44I9ufpqPNA9 |
+        Schedule: https://docs.google.com/spreadsheets/d/15t6UpJGbl97lKOfipYtKSfEcpYAoGmCm |
+        Items: https://docs.google.com/spreadsheets/d/1uRMXJ2bihCzVykeG9ZuKp6RM-MzvtZocFw9OSgMswNs
+      </description>
+    </item>
+
+    <item>
+      <title>OSU</title>
+      <link>https://pcr360.oregonstate.pcr-360.com/</link>
+      <guid>pcr360-osu</guid>
+      <description>
+        Prod: https://pcr360.oregonstate.pcr-360.com/ |
+        Test: https://pcr360-test.oregonstate.pcr-360.com/ |
+        Pcr: https://oregonstate.pcr.pcr-360.com
+      </description>
+    </item>
+
+    <item>
+      <title>SOMS</title>
+      <link>https://pcr360.soms.pcr-360.com/</link>
+      <guid>pcr360-soms</guid>
+      <description>
+        Prod: https://pcr360.soms.pcr-360.com/ |
+        Test: https://pcr360-test.soms.pcr-360.com/ |
+        Pcr: https://soms.pcr.pcr-360.com/ |
+        Drive: https://drive.google.com/drive/folders/14NCt7Ue_LavpLbCE0Lu1wmJJkbCkAPdj |
+        Schedule: https://docs.google.com/spreadsheets/d/168wZqkW52CsyqJf_ec_YMBIvwnOAz122 |
+        Items: https://docs.google.com/spreadsheets/d/1zwqf9-UW3VkOXmMlwffVutuuP_ZvdegR6b5LkcLyTLE
+      </description>
+    </item>
+
+  </channel>
+</rss>
